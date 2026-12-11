@@ -1,0 +1,10 @@
+{
+  "blogs": [
+    {
+      "title": "My First Blog",
+      "content": "This is my first react blog application",
+      "id": "EeqDR_rrpU8"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
