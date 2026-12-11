@@ -1,0 +1,174 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  color: #1e293b;
+}
+
+.app {
+  width: 100%;
+  min-height: 100vh;
+}
+
+header {
+  background: #172554;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+header h1 {
+  margin-bottom: 10px;
+}
+
+.box {
+  background: white;
+  margin: 25px;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px #ccc;
+}
+
+.box h2 {
+  margin-bottom: 20px;
+  color: #172554;
+}
+
+.student-form,
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+  align-items: center;
+}
+
+input,
+select {
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+  outline: none;
+}
+
+input:focus,
+select:focus {
+  border-color: #2563eb;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 3px;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.delete {
+  background: #dc2626;
+}
+
+.delete:hover {
+  background: #b91c1c;
+}
+
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  min-width: 700px;
+}
+
+th {
+  background: #1e3a8a;
+  color: white;
+}
+
+th, td {
+  padding: 13px;
+  text-align: center;
+  border: 1px solid #ddd;
+}
+
+tr:nth-child(even) {
+  background: #f1f5f9;
+}
+
+.summary {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit, minmax(140px, 1fr)
+  );
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.card {
+  background: #dbeafe;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.card h3 {
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.card h2 {
+  color: #1d4ed8;
+  margin: 0;
+}
+
+.warning {
+  color: #dc2626;
+  padding: 8px;
+  background: #fee2e2;
+  margin: 8px 0;
+  border-radius: 5px;
+}
+
+.error {
+  color: red;
+  margin: 10px;
+}
+
+footer {
+  background: #172554;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+  .box {
+    margin: 12px;
+    padding: 15px;
+  }
+
+  .student-form input,
+  .student-form select {
+    width: 100%;
+  }
+
+  header h1 {
+    font-size: 22px;
+  }
+}
